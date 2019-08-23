@@ -33,7 +33,7 @@ Sample config.json:
 
 Sample development.config.js:
 ```
-module.exports = {
+const config = {
   "expo": {
     "name": "Super Law Firm",
     "icon": "./assets/images/superLF.png",
@@ -57,6 +57,8 @@ module.exports = {
     API_BASE_URL: 'https://intake.casepacer.com/RestClientMobile/'
   }
 };
+// export a promise if async operation is required (e.g. ajax/fetch call)
+module.exports = Promise.resolve(config);
 ```
 
 Sample cli command:
